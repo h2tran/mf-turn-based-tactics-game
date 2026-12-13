@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emberfall Tactics — Hold the Ford</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="title-block">
+      <h1>EMBERFALL TACTICS</h1>
+      <p id="subtitle">Chapter I — Hold the Ford of the Ashen River</p>
+    </div>
+    <div id="objective">
+      <span class="obj-label">OBJECTIVE</span>
+      <span id="objective-text">Defeat Warlord Vex and his raiding band</span>
+    </div>
+    <div id="round-box">
+      <span class="obj-label">ROUND</span>
+      <span id="round-num">1</span>
+    </div>
+    <button id="end-turn" type="button">End Turn ⏎</button>
+  </header>
+
+  <main id="stage">
+    <section id="board-wrap">
+      <canvas id="board" width="864" height="648"></canvas>
+      <div id="banner" class="hidden"></div>
+      <div id="forecast" class="hidden"></div>
+    </section>
+
+    <aside id="side">
+      <div class="panel" id="turn-panel">
+        <h2>Turn Order</h2>
+        <ol id="turn-order"></ol>
+      </div>
+      <div class="panel" id="unit-panel">
+        <h2 id="unit-name">Select a unit</h2>
+        <div id="unit-body">Click one of your blue units, or press Tab to cycle.
+          Blue tiles are movement, red tiles are attack range.
+          Forest and forts grant cover; hills extend a bow's reach.</div>
+      </div>
+      <div class="panel" id="log-panel">
+        <h2>Battle Log</h2>
+        <ul id="log"></ul>
+      </div>
+      <div class="panel" id="help-panel">
+        <h2>Controls</h2>
+        <p>Mouse: select · move · attack<br>
+        Arrows/WASD: cursor &nbsp; Enter: confirm<br>
+        Tab: next unit &nbsp; Space: wait &nbsp; Esc: cancel<br>
+        E: end turn &nbsp; R: restart after defeat</p>
+      </div>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
